@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**NishDevan/NishDevan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm [Devan](https://www.linkedin.com/in/danishpd/), an Undergraduate Computer Engineering Student @ Universitas Indonesia.
 
-Here are some ideas to get you started:
+I like to design and code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+If an idea pops into my head, I'll try to make it straight away!
+
+My main programming language that I currently focused on is React, Javascript, Java, C++, and VHDL. My favorite tool for graphics design is Figma.
+
+**Fun Facts:**
+- I have two cats
+- A coffee enjoyer
+- Gaming (mainly Minecraft and Valorant)
